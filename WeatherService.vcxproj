@@ -123,7 +123,12 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Weather.cpp" />
     <ClCompile Include="WeatherService.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Service.h" />
+    <ClInclude Include="Weather.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
