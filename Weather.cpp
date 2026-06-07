@@ -1,5 +1,6 @@
 #include "Weather.h"
 #include <iostream>
+#include <iomanip>
 
 Weather::Weather(std::string city, double lon, double lat, double temperature,
     std::string weather, double windSpeed, int clouds)
@@ -10,10 +11,11 @@ Weather::Weather(std::string city, double lon, double lat, double temperature,
 
 void Weather::print() const
 {
-    std::cout << "Город: " << city_ << "\n"
-        << "Координаты: (" << lon_ << ", " << lat_ << ")\n"
-        << "Температура: " << temperature_ << " °C\n"
-        << "Погода: " << weather_ << "\n"
-        << "Скорость ветра: " << windSpeed_ << " м/с\n"
-        << "Облачность: " << clouds_ << "%\n";
+    std::cout << std::fixed;
+    std::cout << "City: " << city_ << "\n";
+    std::cout << "Coordinates: (" << std::setprecision(4) << lon_ << ", " << lat_ << ")\n";
+    std::cout << "Temperature: " << std::setprecision(2) << temperature_ << " °C\n";
+    std::cout << "Weather: " << weather_ << "\n";
+    std::cout << "Wind speed: " << windSpeed_ << " m/s\n";
+    std::cout << "Cloudiness: " << clouds_ << "%\n";
 }
