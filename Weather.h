@@ -9,7 +9,6 @@ public:
 
     void print() const;
 
-    // Геттеры (по желанию)
     std::string getCity() const { return city_; }
     double getTemperature() const { return temperature_; }
 
